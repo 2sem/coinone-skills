@@ -1,13 +1,17 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "coinone-skills",
   "description": "Claude Code skills for Coinone Open API — REST V2/V2.1, WebSocket, auth/signing, order safety.",
-  "version": "1.0.0",
-  "skills": [
+  "owner": {
+    "name": "2sem",
+    "url": "https://github.com/2sem"
+  },
+  "plugins": [
     {
       "name": "coinone-openapi",
       "description": "Use when building or debugging integrations against Coinone Open API REST or WebSocket endpoints. Covers Public API V2, Private API V2.1, legacy Private API V2, authentication, signing, rate limits, error handling, and endpoint selection.",
-      "path": "coinone",
-      "source": "https://github.com/2sem/coinone-api-skills"
+      "source": "./coinone",
+      "category": "api"
     }
   ]
 }
